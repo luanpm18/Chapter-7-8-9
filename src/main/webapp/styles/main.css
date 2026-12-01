@@ -1,24 +1,109 @@
 body {
     font-family: Arial, Helvetica, sans-serif;
     font-size: 11pt;
-    margin-left: 2em;
-    margin-right: 2em;
+    margin: 2em;
+    color: #222222;
+    background-color: #ffffff;
 }
+
 h1 {
-    color: blue;
-}
-label {
-    float: left;
-    width: 6em;
+    color: #006699;
+    font-size: 160%;
     margin-bottom: 0.5em;
 }
+
+h2 {
+    color: #333333;
+    font-size: 120%;
+    margin-top: 1em;
+    margin-bottom: 0.5em;
+}
+
+p {
+    margin-top: 0.5em;
+    margin-bottom: 0.8em;
+}
+
+a {
+    color: #0055aa;
+    text-decoration: underline;
+}
+
+table {
+    border-collapse: collapse;
+    margin-top: 0.8em;
+    margin-bottom: 1em;
+    border: 1px solid #999999;
+}
+
+th, td {
+    border: 1px solid #999999;
+    padding: 0.45em 0.8em;
+    text-align: left;
+    vertical-align: middle;
+}
+
+th {
+    background-color: #eeeeee;
+    color: #222222;
+    font-weight: bold;
+}
+
+form {
+    margin-bottom: 0.6em;
+}
+
+table form {
+    margin: 0;
+}
+
+label {
+    float: left;
+    width: 7em;
+    margin-bottom: 0.5em;
+    font-weight: bold;
+}
+
 input[type="text"], input[type="email"] {
-    width: 15em;
+    width: 16em;
+    padding: 0.3em;
+    margin-left: 0.5em;
+    margin-bottom: 0.5em;
+    border: 1px solid #888888;
+}
+
+table input[type="text"] {
+    width: 3em;
+    margin: 0;
+    text-align: center;
+}
+
+input[type="submit"] {
+    padding: 0.35em 0.8em;
+    background-color: #eeeeee;
+    color: #222222;
+    border: 1px solid #888888;
+}
+
+span {
+    display: inline-block;
     margin-left: 0.5em;
     margin-bottom: 0.5em;
 }
+
 br {
     clear: both;
 }
+
 #submit {
-    margin-left: 0.5em; }
+    margin-left: 0.5em;
+    margin-top: 0.3em;
+}
+
+footer {
+    margin-top: 2em;
+    padding-top: 0.5em;
+    border-top: 1px solid #cccccc;
+    font-size: 90%;
+    color: #555555;
+}

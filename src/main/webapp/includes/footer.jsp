@@ -1,3 +1,3 @@
 <footer>
-    <p>&copy; Copyright by Hai Dat</p>
+    <p>&copy; Copyright by Minh Luan</p>
 </footer>
